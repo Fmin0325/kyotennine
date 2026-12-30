@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>拠点ナイン 公式サイト</title>
+<meta name="description" content="ゲーム「拠点ナイン」の公式サイト。Windows版をダウンロードできます。">
+<style>
+:root{color-scheme:light dark;--bg:#e9eef0;--ink:#14262f;--sub:#4c626c;--tile:#cbd6da;--base:#ffb000;--on:#1b1400}
+@media (prefers-color-scheme:dark){:root{--bg:#10222b;--ink:#eef4f5;--sub:#a3b8c0;--tile:#23404c}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:"Hiragino Kaku Gothic ProN","Yu Gothic UI",Meiryo,sans-serif;line-height:1.8}
+main{max-width:60rem;margin:auto;padding:0 1.5rem}
+.hero{min-height:85vh;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:2rem;padding:3rem 0}
+h1{font-size:clamp(3rem,11vw,6rem);line-height:1.15;margin:0;font-weight:900;word-break:keep-all}
+.lead{color:var(--sub);margin:1rem 0 2rem}
+.btn{display:inline-block;background:var(--base);color:var(--on);font-weight:700;font-size:1.15rem;padding:1rem 2rem;text-decoration:none;border-bottom:5px solid #9a6a00}
+.btn:active{transform:translateY(3px);border-bottom-width:2px}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+small{display:block;margin-top:.7rem;color:var(--sub)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:.6rem;width:min(100%,19rem);margin:auto;transform:rotate(45deg) scale(.75)}
+.grid i{aspect-ratio:1;background:var(--tile)}
+.grid i:nth-child(5){background:var(--base)}
+section{padding:2.5rem 0;border-top:2px solid var(--tile)}
+h2{margin:0 0 .5rem;font-size:1.4rem}
+footer{padding:2rem 0;color:var(--sub);font-size:.85rem}
+</style>
+</head>
+<body>
+<main>
+  <div class="hero">
+    <div>
+      <h1>拠点<wbr>ナイン</h1>
+      <p class="lead">Windows向けゲーム「拠点ナイン」の公式サイトです。</p>
+      <!-- setup.exe は、この index.html と同じフォルダに置いてください -->
+      <a class="btn" href="setup.exe" download>ダウンロード（Windows版）</a>
+      <small>ファイル名：setup.exe</small>
+    </div>
+    <div class="grid" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+  </div>
+
+  <section>
+    <h2>ゲームについて</h2>
+
+    <!-- ▼▼▼▼▼ ここから：ゲームの紹介を書く ▼▼▼▼▼
+         <p> と </p> の間の文章を書き換えてください。
+         段落を増やすときは <p>文章</p> を1行足します。 -->
+
+    <p>ゲームの紹介は準備中です。</p>
+
+    <!-- ▲▲▲▲▲ ここまで：ゲームの紹介を書く ▲▲▲▲▲ -->
+
+  </section>
+
+  <section>
+    <h2>インストール方法</h2>
+    <ol>
+      <li>上のボタンから setup.exe をダウンロードします。</li>
+      <li>setup.exe を開き、画面の案内に沿ってインストールします。</li>
+      <li>「拠点ナインをプレイ」のショートカットから起動します。</li>
+    </ol>
+  </section>
+  <footer>© 2026 拠点ナイン</footer>
+</main>
+</body>
+</html>
